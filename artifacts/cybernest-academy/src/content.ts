@@ -12,6 +12,7 @@ export const academyContent = {
     { label: 'Tədris planı', href: '#tedris-plani' },
     { label: 'Təlim formatı', href: '#format' },
     { label: 'Suallar', href: '#suallar' },
+        { label: 'Tədbirlər', href: '/tedbirler' },
   ],
   hero: {
     eyebrow: 'Kibertəhlükəsizlikdə ilk addım',
