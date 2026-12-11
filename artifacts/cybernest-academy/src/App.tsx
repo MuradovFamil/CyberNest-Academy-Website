@@ -18,7 +18,7 @@ import {
 } from 'lucide-react';
 import { SiInstagram, SiTiktok, SiWhatsapp } from 'react-icons/si';
 import { academyContent as content } from './content';
-
+import EventsPage from './pages/events';
 function Brand() {
   return (
     <a className="brand" href="#top" aria-label="CyberNest Academy — ana səhifə">
@@ -556,7 +556,9 @@ function App() {
     ensureMeta('name', 'twitter:title', content.seo.title);
     ensureMeta('name', 'twitter:description', content.seo.description);
   }, []);
-
+  if (window.location.pathname === '/tedbirler') {
+    return <EventsPage />;
+  }
   return (
     <div className="site-shell">
       <a href="#main-content" className="skip-link">Əsas məzmuna keç</a>
